@@ -1,3 +1,3 @@
-Day 1:
+March 16, 2020
 
 Today I started my journey and where better to start than the Navigation Menu that tends to clutter up the screen on mobile and smaller devices. A lot of time today was figuring out comparable font sizes, colors, and styling the basics of the Navigation.  Styled Components are actually REALLY nice since you don't have to keep flipping back and forth between your CSS and JS files, sometimes forgetting a className, etc. However, since they're still new to me, I'm still figuring out the nuances and I'm probably far from using best practice. However, I am happy with the way the Navigation has turned out so far.   

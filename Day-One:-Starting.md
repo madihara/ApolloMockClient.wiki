@@ -12,4 +12,4 @@ Goals for tomorrow:
 
 -work on the chat button component
 
--learn more about styled components
+-learn more about styled components and how to use javascript within them to render different styles
